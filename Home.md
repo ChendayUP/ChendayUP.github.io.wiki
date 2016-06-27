@@ -1,5 +1,5 @@
 # 个人wiki
 
-[[git pro|gitpro-wiki]]
+[[Git Prob笔记|Git Prob笔记]]
 
-[[iOS交互动画|iOS交互动画-wiki]]
+[[iOS交互动画笔记|iOS交互动画笔记]]
