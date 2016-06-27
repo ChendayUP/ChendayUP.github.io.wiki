@@ -1,9 +1,5 @@
 # 个人wiki
 
-## git pro
- [[my internal link|internal-ref]]
-git 基础操作
+[[git pro|gitpro-wiki]]
 
-git 分支管理
-
-## iOS交互动画
+[[iOS交互动画|iOS交互动画-wiki]]
