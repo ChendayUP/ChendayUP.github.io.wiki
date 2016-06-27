@@ -1,2 +1,8 @@
-Welcome to the ChendayUP.github.io wiki!
-第一次提交
+# 个人wiki
+
+## git pro
+git 基础操作
+
+git 分支管理
+
+## iOS交互动画
